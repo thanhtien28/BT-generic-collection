@@ -1,0 +1,7 @@
+F:\c#\btlinqnop\BT-generic-collection\bai16\bin\Debug\bai16.exe.config
+F:\c#\btlinqnop\BT-generic-collection\bai16\bin\Debug\bai16.exe
+F:\c#\btlinqnop\BT-generic-collection\bai16\bin\Debug\bai16.pdb
+F:\c#\btlinqnop\BT-generic-collection\bai16\obj\Debug\bai16.csproj.AssemblyReference.cache
+F:\c#\btlinqnop\BT-generic-collection\bai16\obj\Debug\bai16.csproj.CoreCompileInputs.cache
+F:\c#\btlinqnop\BT-generic-collection\bai16\obj\Debug\bai16.exe
+F:\c#\btlinqnop\BT-generic-collection\bai16\obj\Debug\bai16.pdb
