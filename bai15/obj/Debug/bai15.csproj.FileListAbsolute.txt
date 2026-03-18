@@ -1,0 +1,7 @@
+F:\c#\btlinqnop\Bai1\bai15\bin\Debug\bai15.exe.config
+F:\c#\btlinqnop\Bai1\bai15\bin\Debug\bai15.exe
+F:\c#\btlinqnop\Bai1\bai15\bin\Debug\bai15.pdb
+F:\c#\btlinqnop\Bai1\bai15\obj\Debug\bai15.csproj.AssemblyReference.cache
+F:\c#\btlinqnop\Bai1\bai15\obj\Debug\bai15.csproj.CoreCompileInputs.cache
+F:\c#\btlinqnop\Bai1\bai15\obj\Debug\bai15.exe
+F:\c#\btlinqnop\Bai1\bai15\obj\Debug\bai15.pdb
